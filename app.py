@@ -30,7 +30,7 @@ SL_TZ = timezone(timedelta(hours=5, minutes=30))   # Sri Lanka time (no DST)
 LAST_SEEN = {}                          # name -> unix time of last activity (for "online now")
 AWAY_SECONDS = 15 * 60                  # coming back after this long counts as "online again"
 ONLINE_SECONDS = 3 * 60                 # seen within this long = online now
-DEFAULT_ADMIN_USER = '-@ShadowXcheatZz'
+DEFAULT_ADMIN_USER = 'ShadowXcheatZz'
 DEFAULT_ADMIN_PASS_HASH = 'scrypt:32768:8:1$ytqB0bcD1xPR0h7B$e3a7b965a93336ad98c1cd807ee87e7d4849b26a3b9ed9c71edabf4c36bd746b820030bed5216cb371ffd6e05ef39d18f105016ccd2f05c8c104683d31b7ac14'
 
 INDEX_HTML = r'''<!doctype html>
